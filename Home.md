@@ -7,7 +7,7 @@
 `}`
 
 This means: 
-  * load the model saved in the file "irismodel.pkl" at url "/iris" at serer startup.
+  * load the model saved in the file "irismodel.pkl" at url "/iris" at server startup.
   * load the model saved in the file "bostonmodel.pkl" at url "/boston" at server startup.
 
 When the server starts, it reads the models into main memory and can serve the predictions at the given url.
