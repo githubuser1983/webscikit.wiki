@@ -26,6 +26,6 @@ Copy manually (this will change hopefully in future, as I want to write a script
 So you run the command from inside the `boston4/` directory:
 `cp boston4.p* {root-path of your webscikit-installation}/examples/models/.`
 Then in the last step curl that you want to upload to the server:
-`curl -X GET http://localhost:8000/loadModelAtUrl?url=/boston4&model=boston4_model.pkl`
+`curl -X GET http://localhost:8000/loadModelAtURL?url=/boston4&model=boston4_model.pkl`
 Now you should see at stats that your model is uploaded:
 `curl -X GET http://localhost:8000/stats`
