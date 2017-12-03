@@ -6,8 +6,8 @@ You could start as follows: (This assumes that you have already run `source expo
 
 This will create:
 `
-* boston4/fit_boston4.py
-* boston4/boston4_model.py
+ boston4/fit_boston4.py
+ boston4/boston4_model.py
 `
 
 Start by modifying `fit_boston4.py` so that you read your data-files, create a scikit-learn model and then save it.
