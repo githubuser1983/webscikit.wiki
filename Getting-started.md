@@ -1,11 +1,16 @@
-source export_WEBSCIKITMODELSPATH.sh
+Here is how you get started with the examples:
 
-cd server/
+# export env vars:
+`source export_WEBSCIKITMODELSPATH.sh`
 
-./webserver.py
+# start the server:
+`cd server/`
 
-cd ../example/requests/
+`./webserver.py`
 
-./curl_boston.sh
+# open a new terminal and then start the example requests:
+`cd ../example/requests/`
 
-./curl_boston2.sh
+`./curl_boston.sh`
+
+`./curl_boston2.sh`
